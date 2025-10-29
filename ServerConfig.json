@@ -1,0 +1,33 @@
+{
+  "name": "lightdash",
+  "displayName": "Lightdash",
+  "description": "A MCP(Model Context Protocol) server that accesses to Lightdash",
+  "tools": [
+    "lightdash_list_projects",
+    "lightdash_get_project",
+    "lightdash_list_spaces",
+    "lightdash_list_charts",
+    "lightdash_list_dashboards",
+    "lightdash_get_custom_metrics",
+    "lightdash_get_catalog",
+    "lightdash_get_metrics_catalog",
+    "lightdash_get_charts_as_code",
+    "lightdash_get_dashboards_as_code",
+    "lightdash_get_metadata",
+    "lightdash_get_analytics",
+    "lightdash_get_user_attributes"
+  ],
+  "resources": [],
+  "prompts": [],
+  "env": {
+    "LIGHTDASH_API_KEY": {
+      "description": "Your Lightdash PAT (Personal Access Token)",
+      "required": true
+    },
+    "LIGHTDASH_API_URL": {
+      "description": "The API base URL (default: https://app.lightdash.cloud)",
+      "required": false
+    }
+  },
+  "args": []
+}
